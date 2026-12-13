@@ -112,3 +112,11 @@ Completion report
 State whether the draft is complete. Report the word count, source
 entries covered, and any omissions, assumptions, or unresolved conflicts.
 ```
+
+## AI software factory prompts
+
+These copy-ready prompts follow one feature through three phases. They assume an existing application checkout and a maintainer who approves the design before implementation. Run each prompt in the application checkout so the next phase can read its handoff.
+
+1. [Spike](examples/spike.md) investigates filtered CSV export and writes `spike-report.md`.
+2. [Design](examples/design.md) uses the spike evidence to write `design.md` with acceptance criteria for maintainer approval.
+3. [Implement](examples/implement.md) uses the approved design to produce a local patch and report verification against each criterion.
