@@ -9,6 +9,8 @@ Use three references to define a creative territory. Translate each reference in
 
 ## Draft the prompt
 
+For visual briefs that need reference ideas or clearer roles for the three influences, consult [Visual triangulations](references/visual-triangulations.md). It includes a cross-disciplinary palette, example combinations, and the optional Form, Surface, and Spirit framework.
+
 1. Identify the subject, audience, intended effect, output medium, and constraints. Preserve supplied references. When asked to select references, choose three with distinct contributions and at least one productive tension. Use named placeholders in reusable templates.
 2. Extract what each reference contributes. For visual work, consider structure, materials, composition, and emotional effect. For nonvisual work, consider mechanisms, incentives, decision rules, or modes of expression. Name familiar motifs, stereotypes, and shortcuts to suppress where relevant.
 3. Find shared principles and productive contradictions. Convert them into instructions that affect concrete choices. Specify which principle shapes which decision and how the others constrain or transform it. Ask for at least one emergent property that depends on the interaction of all three references.
