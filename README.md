@@ -120,3 +120,49 @@ These copy-ready prompts follow one feature through three phases. They assume an
 1. [Spike](examples/spike.md) investigates filtered CSV export and writes `spike-report.md`.
 2. [Design](examples/design.md) uses the spike evidence to write `design.md` with acceptance criteria for maintainer approval.
 3. [Implement](examples/implement.md) uses the approved design to produce a local patch and report verification against each criterion.
+
+## Triangulated prompting
+
+The [`triangulated-prompting` skill](.agents/skills/triangulated-prompting/SKILL.md) creates prompts for exploring the intersection of three references. Give each reference a distinct role, then specify how the three principles interact in the result. The same approach can guide an image, a product concept, or a design proposal.
+
+Codex discovers the skill when you open this checkout. To use it across projects, run the following from the checkout.
+
+```sh
+mkdir -p "$HOME/.agents/skills"
+cp -R .agents/skills/triangulated-prompting "$HOME/.agents/skills/"
+```
+
+Type `$triangulated-prompting` in Codex and describe the subject, three references, intended audience or effect, and desired output. If you want variations, ask for one version led by each reference. Any percentages you provide serve as relative art direction.
+
+### Worked example
+
+**Input to Codex**
+
+```text
+$triangulated-prompting Draft an image prompt for a public library
+wayfinding sign. Combine Swiss typography, scientific instrumentation,
+and Japanese minimalism. It should help first-time visitors orient
+themselves quickly in a bright lobby.
+```
+
+**Example generated prompt**
+
+```text
+Create a front-facing concept rendering of a public library wayfinding
+sign in a bright lobby. Use the typographic grid of Swiss graphic
+design to align destination names and arrows. Borrow the clear scale
+and consistent marks of scientific instruments to show walking distance.
+Use generous empty space, informed by Japanese minimalism, to isolate
+the routes at each decision point.
+
+Align each destination, arrow, and distance mark on one reading line.
+Keep the scale visible beside the route it measures, with blank space
+between routes so visitors can scan a heading and estimate the walk in
+one glance. Show three destinations: Returns, Reading Room, and Lift.
+Avoid decorative gauge dials, grid lines, and ornamental motifs.
+
+Render a matte sign under soft daylight at eye level. Keep all labels
+and arrows legible and make the route hierarchy clear at a glance.
+```
+
+The three references shape one reading line. The grid aligns it, the distance marks add useful information, and the spacing keeps each route visually distinct.
